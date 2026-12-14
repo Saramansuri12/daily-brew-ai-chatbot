@@ -1,0 +1,17 @@
+
+{
+  "countries": {
+    "IN": {
+      "currency": "INR",
+      "language": ["English"],
+      "delivery_time": "3-7 business days",
+      "shipping_time": "1-2 business days"
+    },
+    "AE": {
+      "currency": "AED",
+      "language": ["English", "Arabic"],
+      "delivery_time": "2-5 business days",
+      "shipping_time": "1-2 business days"
+    }
+  }
+}

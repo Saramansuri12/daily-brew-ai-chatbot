@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Brew | Cold Brew Coffee</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Offer Banner -->
+    <div id="offer-banner" class="offer-banner" style="display: none;">
+        <p id="offer-message"></p>
+        <span id="coupon-code"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Daily Brew</h1>
+        <p>Fresh Coffee. Better Moments.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Product Selection -->
+        <section class="product-selector">
+            <label for="product-select">Choose your coffee:</label>
+
+            <select id="product-select">
+                <option value="classic-cold-brew">Classic Cold Brew</option>
+                <option value="hazelnut-cold-brew">Hazelnut Cold Brew</option>
+            </select>
+        </section>
+
+        <!-- Product Details -->
+        <section id="product-details">
+
+            <div class="product-image">
+                <img id="product-image" src="" alt="Daily Brew coffee">
+            </div>
+
+            <div class="product-info">
+                <h2 id="product-name"></h2>
+                <p id="product-subtitle"></p>
+                <p id="product-pack"></p>
+
+                <div class="price">
+                    <span id="product-price"></span>
+                    <del id="product-mrp"></del>
+                </div>
+
+                <p id="product-discount"></p>
+
+                <button class="buy-button">Add to Cart</button>
+            </div>
+
+        </section>
+
+        <!-- Benefits -->
+        <section class="section">
+            <h2>Why You'll Love It</h2>
+            <div id="benefits" class="benefits-grid"></div>
+        </section>
+
+        <!-- Ingredients -->
+        <section class="section">
+            <h2>Ingredients</h2>
+            <ul id="ingredients"></ul>
+        </section>
+
+        <!-- Serving Instructions -->
+        <section class="section">
+            <h2>How to Serve</h2>
+            <ol id="serving"></ol>
+        </section>
+
+        <!-- FAQs -->
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+            <div id="faqs"></div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="section">
+            <h2>Customer Reviews</h2>
+
+            <div class="review-summary">
+                <span id="review-rating"></span>
+                <span id="review-total"></span>
+            </div>
+
+            <div id="reviews"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Daily Brew. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

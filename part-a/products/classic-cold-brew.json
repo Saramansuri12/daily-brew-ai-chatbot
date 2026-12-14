@@ -1,0 +1,73 @@
+
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "Smooth, refreshing coffee brewed slowly for a naturally rich taste.",
+  "pack": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "image":"https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&auto=format&fit=crop",
+  "benefits": [
+    {
+      "title": "Smooth Taste",
+      "description": "Slow-brewed for a naturally smooth and balanced coffee flavour."
+    },
+    {
+      "title": "Ready to Drink",
+      "description": "Enjoy refreshing cold brew whenever you need a coffee break."
+    },
+    {
+      "title": "Convenient Pack",
+      "description": "Six individual 200 ml bottles make it easy to enjoy at home or on the go."
+    }
+  ],
+  "ingredients": [
+    "Water",
+    "100% Arabica coffee"
+  ],
+  "serving": [
+    "Chill the bottle before serving.",
+    "Pour into a glass over ice.",
+    "Add milk or your preferred sweetener if desired.",
+    "Enjoy your refreshing cold brew."
+  ],
+  "faqs": [
+    {
+      "question": "What is cold brew coffee?",
+      "answer": "Cold brew is coffee prepared by steeping coffee grounds in cold water for an extended period."
+    },
+    {
+      "question": "How much coffee is included?",
+      "answer": "This pack contains six bottles, each with 200 ml of cold brew."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep the bottles refrigerated at 2–6°C."
+    },
+    {
+      "question": "Can I add milk to it?",
+      "answer": "Yes. You can enjoy it black or mix it with milk and ice."
+    }
+  ],
+  "reviews": {
+    "rating": 4.5,
+    "total": 128,
+    "items": [
+      {
+        "name": "Aarav",
+        "rating": 5,
+        "comment": "Smooth coffee and very refreshing. Great for summer."
+      },
+      {
+        "name": "Meera",
+        "rating": 4,
+        "comment": "Good taste and convenient bottle size."
+      },
+      {
+        "name": "Rohan",
+        "rating": 5,
+        "comment": "Love the rich coffee flavour. Would order again."
+      }
+    ]
+  }
+}

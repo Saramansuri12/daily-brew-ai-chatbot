@@ -1,0 +1,74 @@
+
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "subtitle": "A smooth cold brew with a delicious roasted hazelnut flavour.",
+  "pack": "200 ml × 6 pack",
+  "price": 570,
+  "mrp": 650,
+  "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&auto=format&fit=crop",
+  "benefits": [
+    {
+      "title": "Nutty Flavour",
+      "description": "Enjoy a delicious hazelnut-inspired coffee experience."
+    },
+    {
+      "title": "Smooth and Refreshing",
+      "description": "A chilled coffee drink with a rich and balanced taste."
+    },
+    {
+      "title": "Ready to Enjoy",
+      "description": "Convenient individual bottles for your daily coffee moments."
+    }
+  ],
+  "ingredients": [
+    "Water",
+    "Coffee extract",
+    "Hazelnut flavouring"
+  ],
+  "serving": [
+    "Refrigerate before serving.",
+    "Pour into a glass over ice.",
+    "Add milk for a creamier taste if desired.",
+    "Stir and enjoy."
+  ],
+  "faqs": [
+    {
+      "question": "What does hazelnut cold brew taste like?",
+      "answer": "It combines smooth coffee flavour with a sweet, nutty hazelnut note."
+    },
+    {
+      "question": "How many bottles are included?",
+      "answer": "Each pack contains six 200 ml bottles."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep the bottles refrigerated at 2–6°C."
+    },
+    {
+      "question": "Can I drink it with milk?",
+      "answer": "Yes. Enjoy it black or add milk and ice according to your preference."
+    }
+  ],
+  "reviews": {
+    "rating": 4.7,
+    "total": 96,
+    "items": [
+      {
+        "name": "Ananya",
+        "rating": 5,
+        "comment": "The hazelnut flavour is delicious. Very smooth."
+      },
+      {
+        "name": "Kabir",
+        "rating": 4,
+        "comment": "A nice change from regular cold brew."
+      },
+      {
+        "name": "Isha",
+        "rating": 5,
+        "comment": "Great coffee for an afternoon refreshment."
+      }
+    ]
+  }
+}

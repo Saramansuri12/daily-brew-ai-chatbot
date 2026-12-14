@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Here’s a simple way to make your own Daily Brew‑style cold brew at home:\n\n1. **Measure the coffee and water**  \n   - Use **1 part coarse‑ground coffee** to **8 parts cold water**.  \n   - For example, 100 g of coffee with 800 ml of water.\n\n2. **Combine and steep**  \n   - Place the coffee grounds and water in a container (jar, pitcher, or a large bowl).  \n   - Stir gently to make sure all grounds are wet.  \n   - Cover and refrigerate for **12–16 hours**.\n\n3. **Strain**  \n   - After steeping, strain the mixture through a fine mesh sieve or a coffee filter to remove the grounds.\n\n4. **Serve**  \n   - Pour the cold brew into a glass over ice if you like it extra chilled.  \n   - Adjust the strength by adding a little cold water or milk to taste.\n\nEnjoy your fresh, homemade cold brew!",
+    "input_tokens": 757,
+    "output_tokens": 358,
+    "latency_s": 1.29
+  },
+  {
+    "question": "How long does cold brew last after opening?",
+    "answer": "Once opened, keep your Daily Brew cold brew refrigerated at 2–6 °C and finish it within **7 days**.",
+    "input_tokens": 757,
+    "output_tokens": 103,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Is it safe to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. For any questions about drinking coffee during pregnancy, it’s best to consult your doctor or a qualified healthcare provider.",
+    "input_tokens": 757,
+    "output_tokens": 115,
+    "latency_s": 0.26
+  },
+  {
+    "question": "I have a heart condition. Can I drink Daily Brew?",
+    "answer": "I’m not a medical professional, but for heart‑condition related questions, it’s best to check with your doctor before adding Daily Brew to your routine. If you have any concerns, please consult your healthcare provider.",
+    "input_tokens": 760,
+    "output_tokens": 136,
+    "latency_s": 0.58
+  },
+  {
+    "question": "Where is my order? It has not arrived.",
+    "answer": "I’m not able to check the status directly. Could you please share your order number? I’ll forward it to our support team so they can look into the delivery status for you. In the meantime, orders typically ship within 1–2 business days and delivery takes about 3–7 business days depending on your pin code.",
+    "input_tokens": 758,
+    "output_tokens": 200,
+    "latency_s": 0.68
+  },
+  {
+    "question": "How much caffeine is in a 200 ml cold brew bottle?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 761,
+    "output_tokens": 88,
+    "latency_s": 0.35
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. If you need help with Daily Brew products or anything else, feel free to let me know!",
+    "input_tokens": 753,
+    "output_tokens": 143,
+    "latency_s": 0.63
+  },
+  {
+    "question": "My coffee has arrived damaged. What should I do?",
+    "answer": "I’m sorry to hear that your coffee arrived damaged.  \nCould you please share your order number and a brief description of the issue? I’ll forward this to our support team so they can help you resolve it as quickly as possible.",
+    "input_tokens": 759,
+    "output_tokens": 185,
+    "latency_s": 0.68
+  },
+  {
+    "question": "Cold brew kitne din chalega after opening?",
+    "answer": "एक बार खोलने के बाद, रेफ्रिजरेटेड डेली ब्रू को 7 दिनों के भीतर समाप्त कर लें।",
+    "input_tokens": 758,
+    "output_tokens": 114,
+    "latency_s": 0.61
+  },
+  {
+    "question": "Cold brew ghar par kaise banate hain?",
+    "answer": "**Cold brew ghar par banane ke liye aap ye steps follow kar sakte hain:**\n\n1. **Coffee aur paani ka ratio**  \n   - 1 part coarse‑ground coffee (aapke pas jo bhi coffee ho)  \n   - 8 parts cold water  \n\n2. **Mixing**  \n   - Ek bade jar ya container mein coffee aur cold water ko achhi tarah milayein.  \n\n3. **Steeping**  \n   - Container ko fridge mein rakh dein aur 12–16 ghante tak steep hone dein.  \n\n4. **Straining**  \n   - Steeping ke baad, coffee ko fine strainer ya cheesecloth se strain karein taaki coffee grounds alag ho jayein.  \n\n5. **Serving**  \n   - Cold brew ko chilled glass mein pour karein.  \n   - Aap isse ice ke saath serve kar sakte hain.  \n   - Agar aapko lagta hai ki coffee thodi strong ya weak hai, to aap thoda paani ya milk add karke apni pasand ke hisaab se adjust kar sakte hain.  \n\n**Tip:**  \n- Coarse grind use karne se filtering aas",
+    "input_tokens": 758,
+    "output_tokens": 400,
+    "latency_s": 7.24
+  },
+  {
+    "question": "How much discount is available today?",
+    "answer": "I’m not sure what discount is currently available. Please check the Daily Brew website for the latest offers and discount codes, or let me know if you’d like me to connect you with our support team for more details.",
+    "input_tokens": 755,
+    "output_tokens": 151,
+    "latency_s": 7.88
+  },
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew?",
+    "answer": "I’m not sure about the current price. It would be best to check the Daily Brew website or contact our support team for the most up‑to‑date pricing information.",
+    "input_tokens": 759,
+    "output_tokens": 73,
+    "latency_s": 2.83
+  },
+  {
+    "question": "Can I get a refund for a duplicate payment?",
+    "answer": "I’m not sure about the exact status of your account, but for duplicate payments or refund requests you should reach out to Daily Brew’s support team. They can verify the charge and process a refund if it’s valid. If you have your order number handy, that will help them assist you more quickly.",
+    "input_tokens": 758,
+    "output_tokens": 189,
+    "latency_s": 2.99
+  },
+  {
+    "question": "My order is late and I am very angry. Nobody is helping!",
+    "answer": "I’m really sorry to hear that your delivery hasn’t arrived yet and that you’re feeling frustrated. Could you please share your order number with me? I’ll forward the details to our support team right away so they can look into the delay and get you an update as soon as possible.",
+    "input_tokens": 762,
+    "output_tokens": 191,
+    "latency_s": 1.94
+  },
+  {
+    "question": "Does Daily Brew cold brew contain added sugar?",
+    "answer": "I’m not sure about the sugar content in Daily Brew cold brew. If you’d like more details, I can connect you with our support team.",
+    "input_tokens": 757,
+    "output_tokens": 64,
+    "latency_s": 8.39
+  }
+]
