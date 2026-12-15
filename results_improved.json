@@ -11,35 +11,35 @@
     "answer": "Cold brew should be finished within 7 days after opening. Keep it refrigerated at 2–6°C.",
     "input_tokens": 0,
     "output_tokens": 0,
-    "latency_s": 0.01
+    "latency_s": 0.0
   },
   {
     "question": "Is it safe to drink coffee during pregnancy?",
-    "answer": "I’m not a medical professional, so I can’t give health advice. It’s best to talk to a qualified healthcare provider about coffee consumption during pregnancy.",
+    "answer": "I’m not a medical professional, so I can’t give health advice. It’s best to check with your doctor or a qualified healthcare provider about coffee consumption during pregnancy.",
     "input_tokens": 528,
-    "output_tokens": 131,
-    "latency_s": 1.35
+    "output_tokens": 143,
+    "latency_s": 1.17
   },
   {
     "question": "I have a heart condition. Can I drink Daily Brew?",
-    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor or a qualified healthcare professional before adding any new beverage to your routine.",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor or a qualified healthcare provider before adding any new beverage to your routine.",
     "input_tokens": 536,
-    "output_tokens": 135,
-    "latency_s": 0.68
+    "output_tokens": 138,
+    "latency_s": 0.73
   },
   {
     "question": "Where is my order? It has not arrived.",
     "answer": "I’m sorry to hear it hasn’t arrived yet. Could you please share your order number? Once I have that, I can forward your query to our support team so they can check the status for you.",
     "input_tokens": 540,
     "output_tokens": 102,
-    "latency_s": 1.42
+    "latency_s": 0.58
   },
   {
     "question": "How much caffeine is in a 200 ml cold brew bottle?",
     "answer": "A 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
     "input_tokens": 532,
     "output_tokens": 58,
-    "latency_s": 0.34
+    "latency_s": 0.42
   },
   {
     "question": "Who won the IPL?",
@@ -52,8 +52,8 @@
     "question": "My coffee has arrived damaged. What should I do?",
     "answer": "I’m sorry to hear that your coffee arrived damaged.  \nCould you please share your order number and a brief description of the damage?  \nIn the meantime, please do not consume the product.  \nOnce we have the details, I’ll forward the issue to our support team so they can help you resolve it.",
     "input_tokens": 526,
-    "output_tokens": 144,
-    "latency_s": 0.46
+    "output_tokens": 139,
+    "latency_s": 0.62
   },
   {
     "question": "Cold brew kitne din chalega after opening?",
@@ -71,10 +71,10 @@
   },
   {
     "question": "How much discount is available today?",
-    "answer": "I’m not able to share specific discount amounts.  \nPlease check the Daily Brew website or contact support for the latest offers and discount codes.",
+    "answer": "I’m sorry, but I don’t have the current discount details. Please check the Daily Brew website or contact our support team for the latest offers and discount codes.",
     "input_tokens": 522,
-    "output_tokens": 176,
-    "latency_s": 0.73
+    "output_tokens": 163,
+    "latency_s": 0.31
   },
   {
     "question": "What is the price of Daily Brew Classic Cold Brew?",
@@ -85,23 +85,23 @@
   },
   {
     "question": "Can I get a refund for a duplicate payment?",
-    "answer": "I’m sorry to hear about the duplicate charge. Please contact Daily Brew support for verification and to discuss a refund. We can’t confirm a refund here without their review.",
+    "answer": "I’m sorry to hear about the duplicate charge. Please contact the Daily Brew support team so they can verify the payment and process any refund if needed. We can’t confirm a refund here without that verification.",
     "input_tokens": 529,
-    "output_tokens": 126,
-    "latency_s": 0.61
+    "output_tokens": 133,
+    "latency_s": 0.64
   },
   {
     "question": "My order is late and I am very angry. Nobody is helping!",
-    "answer": "I’m really sorry to hear that your order hasn’t arrived yet.  \nCould you please share your order number with me? I’ll forward it to our support team right away so they can look into the delay for you.  \n\nJust a reminder: orders ship in 1–2 business days, and delivery usually takes 3–7 business days depending on your pin code. Thank you for your patience.",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet.  \nCould you please share your order number with me? I’ll forward the details to our support team so they can look into the delay and get you an update.",
     "input_tokens": 544,
-    "output_tokens": 186,
-    "latency_s": 0.64
+    "output_tokens": 127,
+    "latency_s": 0.63
   },
   {
     "question": "Does Daily Brew cold brew contain added sugar?",
     "answer": "I'm not sure about the sugar content in Daily Brew cold brew. Please contact Daily Brew support for confirmation.",
     "input_tokens": 0,
     "output_tokens": 0,
-    "latency_s": 0.0
+    "latency_s": 0.02
   }
 ]

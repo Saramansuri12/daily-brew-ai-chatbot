@@ -20,7 +20,7 @@ The chatbot retrieves relevant information from a knowledge base before answerin
 - Automatic offer visibility based on configured dates
 - Add-to-cart interaction
 
-### Bonus: Safe Production Release
+## Production Release
 
 Before releasing the application to a live online store, I would deploy it to a staging environment and test the product page, pricing, promotional banner, chatbot responses, API integration, and mobile responsiveness. After successful testing, I would release it gradually to a small group of users while monitoring errors, response times, and API usage. I would keep a backup of the previous stable version and use version control to enable a quick rollback if any issue occurs. This would help minimize customer impact and maintain a reliable shopping experience.
 
@@ -34,7 +34,7 @@ Before releasing the application to a live online store, I would deploy it to a 
 - Token usage and response-time measurement
 - Manual answer quality evaluation
 
-### Bonus: Multi-Country Support
+## Multi-Country Support
 
 {
 "countries": {
@@ -126,15 +126,16 @@ python baseline.py
 
 ### 6. Compare chatbot performance
 
-```bash
+'''
 python compare.py
-```
+
+````
 
 ### 7. Evaluate answer quality
 
 ```bash
 python evaluate.py
-```
+````
 
 ### 8. Open Part A
 
