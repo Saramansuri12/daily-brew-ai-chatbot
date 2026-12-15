@@ -20,6 +20,10 @@ The chatbot retrieves relevant information from a knowledge base before answerin
 - Automatic offer visibility based on configured dates
 - Add-to-cart interaction
 
+### Bonus: Safe Production Release
+
+Before releasing the application to a live online store, I would deploy it to a staging environment and test the product page, pricing, promotional banner, chatbot responses, API integration, and mobile responsiveness. After successful testing, I would release it gradually to a small group of users while monitoring errors, response times, and API usage. I would keep a backup of the previous stable version and use version control to enable a quick rollback if any issue occurs. This would help minimize customer impact and maintain a reliable shopping experience.
+
 ### Part B – AI Chatbot
 
 - Knowledge base retrieval
@@ -29,6 +33,27 @@ The chatbot retrieves relevant information from a knowledge base before answerin
 - LLM integration using Groq
 - Token usage and response-time measurement
 - Manual answer quality evaluation
+
+### Bonus: Multi-Country Support
+
+{
+"countries": {
+"IN": {
+"currency": "INR",
+"language": ["English"],
+"delivery_time": "3-7 business days",
+"shipping_time": "1-2 business days"
+},
+"AE": {
+"currency": "AED",
+"language": ["English", "Arabic"],
+"delivery_time": "2-5 business days",
+"shipping_time": "1-2 business days"
+}
+}
+}
+
+To support Daily Brew's expansion into Dubai, I would use a country-based configuration file instead of duplicating the application for each country. The configuration would store country-specific settings such as currency (INR or AED), product prices, supported languages (English, Hinglish, or Arabic), and shipping and delivery times. The existing product page, chatbot, and retrieval logic would remain reusable, while the application would load the appropriate configuration based on the selected country. The knowledge base could also include country-specific information where needed, allowing the same chatbot architecture to serve customers in multiple regions with minimal code changes.
 
 ## Project Structure
 
@@ -117,23 +142,26 @@ Open `part-a/index.html` in a browser.
 
 ## Evaluation Results
 
-The chatbot was evaluated using a 15-question test set.
+The chatbot was evaluated using a 15-question test set covering product information, storage, brewing instructions, health-related questions, order support, refunds, complaints, and Hinglish queries.
 
 | Metric                | Baseline | Improved |
 | --------------------- | -------: | -------: |
+| Correct Answers       |    13/15 |    15/15 |
 | Accuracy              |   86.67% |     100% |
-| Average input tokens  |   757.93 |   253.93 |
-| Average output tokens |   167.33 |    70.33 |
-| Average response time | 2.46 sec | 0.36 sec |
+| Average Input Tokens  |   757.93 |   283.80 |
+| Average Output Tokens |   167.33 |    70.53 |
+| Average Response Time | 2.46 sec | 0.42 sec |
 
 ### Improvements
 
 - Accuracy increased by 13.33 percentage points.
-- Input token usage decreased by approximately 66.5%.
-- Output token usage decreased by approximately 58%.
-- Average response time decreased by approximately 85.4%.
+- Input token usage decreased by approximately 62.56%.
+- Output token usage decreased by approximately 57.85%.
+- Average response time decreased by approximately 82.93%.
 
-The improved chatbot uses retrieval, rule-based responses, and LLM responses. Some common answers are generated directly by Python, so the reported token usage represents the complete hybrid system.
+The improved chatbot combines knowledge retrieval, rule-based responses, and LLM-generated responses. Common questions can be answered directly using Python without calling the LLM. Therefore, token usage and response time represent the complete hybrid system.
+
+Accuracy was manually evaluated using the same scoring criteria for both versions. The improved chatbot achieved 15 correct answers out of 15 in this test set.
 
 These results are based on a small manually evaluated test set and do not guarantee accuracy for every possible customer question.
 

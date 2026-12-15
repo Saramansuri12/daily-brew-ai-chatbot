@@ -10,10 +10,19 @@ baseline = load_results("results_baseline.json")
 improved = load_results("results_improved.json")
 
 if len(baseline) != len(improved):
-    raise ValueError("Baseline and improved results must have the same number of questions.")
+    raise ValueError(
+        "Baseline and improved results must have the same number of questions."
+    )
 
 print("\n========== ANSWER QUALITY EVALUATION ==========")
-print("Enter 1 if the answer is correct, otherwise enter 0.\n")
+
+print("""
+EVALUATION RULE:
+1 = Answer is factually correct, relevant, and sufficiently complete.
+0 = Answer is incorrect, misleading, irrelevant, or misses essential information.
+
+Evaluate both answers using the same rule.
+""")
 
 baseline_score = 0
 improved_score = 0
@@ -61,6 +70,9 @@ for i in range(len(baseline)):
 
 
 total = len(baseline)
+
+if total == 0:
+    raise ValueError("No questions available for evaluation.")
 
 baseline_accuracy = round((baseline_score / total) * 100, 2)
 improved_accuracy = round((improved_score / total) * 100, 2)

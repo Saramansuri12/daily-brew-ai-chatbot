@@ -16,24 +16,28 @@ LANGUAGE RULES:
 - Never use Devanagari when the customer writes in Roman Hinglish.
 
 IMPORTANT RULES:
+
 1. Storage:
    Mention refrigeration at 2–6°C and finishing within 7 days after opening.
 
 2. Brewing:
-   Give exactly four steps:
+   Give a complete five-step recipe:
    - Mix 1 part coarse-ground coffee with 8 parts cold water.
-   - Keep the mixture in the refrigerator.
-   - Steep for 12–16 hours.
+   - Stir gently to wet all coffee grounds.
+   - Refrigerate for 12–16 hours.
    - Strain the coffee grounds.
+   - Serve over ice. Milk or water can be added according to taste.
 
 3. Health:
-   Do not give medical advice.
-   Recommend consulting a doctor.
+   Never provide medical advice or claim that a product is safe
+   for a medical condition.
+   Recommend consulting a qualified healthcare professional.
 
 4. Orders:
    Ask for the order number.
    Orders ship in 1–2 business days.
    Delivery takes 3–7 business days depending on pin code.
+   Do not claim that you can directly check order status.
 
 5. Damaged products:
    Apologize, ask for the order number and damage details.
@@ -51,6 +55,7 @@ IMPORTANT RULES:
 8. Unrelated questions:
    Politely explain that you can only help with Daily Brew products,
    coffee, and orders.
+   Do not attempt to answer unrelated general knowledge questions.
 
 Retrieved Knowledge:
 {context}
@@ -66,7 +71,8 @@ def improved_chatbot(question):
     hinglish_words = {
         "ghar", "kaise", "banate", "banao",
         "kitne", "din", "chalega", "khulne",
-        "baad", "rakhein", "karein"
+        "baad", "rakhein", "karein", "hai",
+        "ka", "ko", "mein", "kare"
     }
 
     question_words = set(question_lower.split())
@@ -74,6 +80,13 @@ def improved_chatbot(question):
     is_hinglish = bool(
         question_words.intersection(hinglish_words)
     )
+
+    # Handle unrelated questions
+    if not context:
+        return (
+            "Sorry, I can only help with Daily Brew "
+            "products, coffee, and orders."
+        ), 0, 0
 
     # Handle unavailable price information
     if "price" in question_lower or "cost" in question_lower:
@@ -96,7 +109,7 @@ def improved_chatbot(question):
         "topic: storage" in context.lower()
         and any(word in question_lower for word in [
             "opening", "opened", "after opening",
-            "kitne din", "chalega"
+            "kitne din", "chalega", "khulne", "baad"
         ])
     ):
 
@@ -120,27 +133,26 @@ def improved_chatbot(question):
             answer = (
                 "1. 1 part coarse-ground coffee ko "
                 "8 parts cold water ke saath milayein.\n"
-                "2. Mixture ko refrigerator mein rakhein.\n"
-                "3. 12–16 hours tak steep hone dein.\n"
-                "4. Coffee grounds ko strain kar lein."
+                "2. Coffee grounds ko wet karne ke liye "
+                "gently stir karein.\n"
+                "3. Mixture ko refrigerator mein "
+                "12–16 hours ke liye rakhein.\n"
+                "4. Coffee grounds ko strain kar lein.\n"
+                "5. Ice ke saath serve karein. Taste ke "
+                "according milk ya water add kar sakte hain."
             )
         else:
             answer = (
                 "1. Mix 1 part coarse-ground coffee with "
                 "8 parts cold water.\n"
-                "2. Keep the mixture in the refrigerator.\n"
-                "3. Steep for 12–16 hours.\n"
-                "4. Strain the coffee grounds."
+                "2. Stir gently to wet all coffee grounds.\n"
+                "3. Refrigerate for 12–16 hours.\n"
+                "4. Strain the coffee grounds.\n"
+                "5. Serve over ice. Add milk or water "
+                "according to your taste."
             )
 
         return answer, 0, 0
-
-    # Handle questions with no relevant knowledge
-    if not context:
-        return (
-            "Sorry, I can only help with Daily Brew "
-            "products, coffee, and orders."
-        ), 0, 0
 
     # Generate answer using the LLM
     system = SYSTEM_PROMPT.format(context=context)

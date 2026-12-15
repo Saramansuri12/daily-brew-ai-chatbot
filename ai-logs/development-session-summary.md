@@ -37,18 +37,31 @@ During testing, I identified and fixed several issues:
 
 - Created a set of 15 evaluation questions.
 - Tested baseline and improved chatbot responses.
-- Manually checked answer correctness.
+- Manually evaluated answer correctness using consistent scoring criteria.
 - Compared input tokens, output tokens, and response time.
 - Improved common answers using Python rule-based responses.
+- Tested English and Hinglish questions to verify language handling.
 
 ### Final Results
 
 | Metric                | Baseline | Improved |
 | --------------------- | -------: | -------: |
+| Correct Answers       |    13/15 |    15/15 |
 | Accuracy              |   86.67% |     100% |
-| Average input tokens  |   757.93 |   253.93 |
-| Average output tokens |   167.33 |    70.33 |
-| Average response time | 2.46 sec | 0.36 sec |
+| Average Input Tokens  |   757.93 |   283.80 |
+| Average Output Tokens |   167.33 |    70.53 |
+| Average Response Time | 2.46 sec | 0.42 sec |
+
+### Performance Improvements
+
+- Accuracy increased by 13.33 percentage points.
+- Input token usage decreased by approximately 62.56%.
+- Output token usage decreased by approximately 57.85%.
+- Average response time decreased by approximately 82.93%.
+
+The improved chatbot uses a hybrid architecture combining retrieval, Python rule-based responses, and LLM-generated responses. Some common questions are answered directly without an LLM API call.
+
+These results are based on a manually evaluated test set of 15 questions and do not guarantee accuracy for every possible customer query.
 
 ## 5. Independent Decision
 

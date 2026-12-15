@@ -4,7 +4,7 @@
 
 I used AI coding assistance during the development of the Daily Brew project to understand requirements, generate code, improve chatbot retrieval, debug issues, and prepare documentation.
 
-I tested the generated code using different questions and checked whether the chatbot selected the correct knowledge and provided accurate answers.
+I tested the generated code using different questions and checked whether the chatbot retrieved relevant knowledge and provided accurate answers.
 
 ## 1. Three Cases Where AI Was Wrong or Sub-optimal
 
@@ -16,18 +16,18 @@ When I tested the question:
 
 "I was charged twice for my order."
 
-The chatbot initially retrieved the general order information (`kb-004`) instead of the duplicate payment information.
+The chatbot initially retrieved general order information (`kb-004`) instead of the duplicate payment information.
 
 **How I caught it:**
 
-I checked the retrieved knowledge and noticed that it was not relevant to the customer's payment problem.
+I inspected the retrieved knowledge and noticed that it was not relevant to the customer's payment problem.
 
 **How I fixed it:**
 
 - Added related keywords such as `twice`, `charged`, `charge`, and `double`.
-- Improved the retrieval scoring for duplicate payment questions.
+- Improved retrieval scoring for duplicate payment questions.
 - Added stronger matching for the duplicate payment knowledge entry (`kb-011`).
-- Tested the question again.
+- Tested the question again to verify retrieval.
 
 ### Case 2: Incorrect Language for Hinglish Answers
 
@@ -48,6 +48,7 @@ I manually checked the chatbot response and noticed that its language did not ma
 - Added Hinglish word detection.
 - Updated the response logic to generate Roman Hinglish answers.
 - Tested Hinglish storage and brewing questions again.
+- Verified that both storage and brewing questions were answered correctly in Roman Hinglish.
 
 ### Case 3: Retrieval Was Not Specific Enough for Damaged Products
 
@@ -91,21 +92,35 @@ I verified the project by:
 - Testing different English and Hinglish questions.
 - Checking retrieved knowledge entries.
 - Comparing baseline and improved chatbot answers.
-- Manually evaluating answer quality.
+- Manually evaluating answer quality using the same scoring criteria.
 - Measuring token usage and response time.
 - Checking that API keys were not included in source code.
 
 ## 4. Evaluation Results
 
+The chatbot was evaluated using a manually checked test set of 15 questions.
+
 | Metric                | Baseline | Improved |
 | --------------------- | -------: | -------: |
+| Correct Answers       |    13/15 |    15/15 |
 | Accuracy              |   86.67% |     100% |
-| Average input tokens  |   757.93 |   253.93 |
-| Average output tokens |   167.33 |    70.33 |
-| Average response time | 2.46 sec | 0.36 sec |
+| Average Input Tokens  |   757.93 |   283.80 |
+| Average Output Tokens |   167.33 |    70.53 |
+| Average Response Time | 2.46 sec | 0.42 sec |
 
-The evaluation was performed on a test set of 15 questions. The improved chatbot uses retrieval, rule-based responses, and LLM responses.
+### Improvements
+
+- Accuracy increased by 13.33 percentage points.
+- Input token usage decreased by approximately 62.56%.
+- Output token usage decreased by approximately 57.85%.
+- Average response time decreased by approximately 82.93%.
+
+The improved chatbot uses knowledge retrieval, rule-based responses, and LLM-generated responses. Some common questions are answered directly using Python, so the token and response-time measurements represent the complete hybrid system.
+
+These results are based on a small manually evaluated test set and do not guarantee accuracy for every possible customer question.
 
 ## Conclusion
 
-AI helped me develop and improve the project, but testing and verification were important parts of my work. I checked incorrect retrieval results, corrected language handling, improved knowledge matching, and made independent design decisions based on testing.
+AI helped me develop and improve the project, but testing and verification were important parts of my work. I identified incorrect retrieval results, corrected language handling, improved knowledge matching, and made independent design decisions based on testing.
+
+The final evaluation showed that the improved hybrid chatbot performed better than the baseline in answer quality, token usage, and response time.
